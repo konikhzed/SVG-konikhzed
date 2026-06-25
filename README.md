@@ -1,32 +1,24 @@
 # SVG-konikhzed
 
-پروژه تبدیل تصویر به SVG و طراحی الگوهای هندسی بر اساس **نسبت طلایی** و **اعداد خاص Konikhzed**.
+**Advanced Generative SVG Art** powered by **Golden Ratio** and **Konikhzed Numbers**.
 
-## اعداد استفاده شده
-16.3248, 8.1624, 5.4425, 4.0819, 3.2655, 2.7212, 2.3325, 2.0409, 1.8142
+## Gallery
 
-## قابلیت‌ها
-- طراحی الگوی هندسی لایه‌ای با زوایای طلایی
-- تبدیل عکس به SVG با تزریق اعداد Konikhzed
-- تولید SVG انیمیشنی
-- نسخه‌های رنگی مختلف
+![Masterpiece](examples/konikhzed_masterpiece.svg)
 
-## نصب
+## Features
+- Mathematical patterns with Golden Ratio
+- Real-time Weather-based SVG generation
+- Image to SVG converter
+- Animated SVGs
+- CLI and Streamlit Web App
+
+## Quick Start
 ```bash
-pip install svgwrite opencv-python numpy
+git clone https://github.com/konikhzed/SVG-konikhzed.git
+cd SVG-konikhzed
+pip install -r requirements.txt
+python konikhzed_svg.py --weather "Tehran"
 ```
 
-## اجرا
-```bash
-python konikhzed_svg.py
-```
-
-## مثال استفاده
-```python
-from konikhzed_svg import KonikhzedSVGDesigner
-
-designer = KonikhzedSVGDesigner()
-designer.create_konikhzed_pattern(layers=15)
-```
-
-پروژه کاملاً عمومی و آزاد است.
+**Try it and create beautiful math art!**
